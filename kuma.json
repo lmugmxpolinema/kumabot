@@ -1,0 +1,535 @@
+{
+  "SERVER": [
+    {
+      "name": "GTW CLEON",
+      "type": "ping",
+      "status": 1
+    },
+    {
+      "name": "CCTVAirMancurAlun-AlunWates",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "AlunAlunKidul",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "CCTVTempelTC",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "SimpangJejeranSelatan",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "AmbarukmoPlazaTimur",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "SimpangKlodranSelatan",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "SimpangGambiranTimur",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "TPRPantaiBaron1",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "SimpangKarangTunggal/RSPratama",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "PasarBantul",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "SimpangWirobrajan",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "SimpangPasebanSelatan",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "PantaiBaron",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "SimpangPermata",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "SimpangGoseTimur",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "SimpangBausasran",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "SimpangMelia",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "BunderanSrandakan",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "TitikNolKilometer(PojokBNI)",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "UPTMalio24SimpangReksobayan",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "KebunBuahMangunan",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "PantaiParangtritis",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "UPTMalio21UtaraInnaGaruda",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "SimpangJlagran/Badran",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "PintuPerlintasanKATimur",
+      "type": "keyword",
+      "status": 0
+    },
+    {
+      "name": "SimpangKleringan3",
+      "type": "keyword",
+      "status": 0
+    },
+    {
+      "name": "LabkesKulonProgo",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "SimpangKleringan1",
+      "type": "keyword",
+      "status": 0
+    },
+    {
+      "name": "PintuPerlintasanKABarat",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "SimpangKarangnongkoViewUtaraTimur(NyiAgengSerang)",
+      "type": "keyword",
+      "status": 1
+    }
+  ],
+  "CCTV NATARU": [
+    {
+      "name": "MargoUtomoWismaRatih",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "SimpangTerminalWates",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "SimpangTugu",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "DemenGlagahTC",
+      "type": "keyword",
+      "status": 0
+    },
+    {
+      "name": "AlunAlunUtara1",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "Gramedia",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "TuguSelamatDatangPatuk",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "BundaranUGM1",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "PiyunganTC",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "BunderanPLN",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "EmbungTambakboyo",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "BunderanSiyonoTimur",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "CandiSambisari",
+      "type": "keyword",
+      "status": 0
+    },
+    {
+      "name": "CandiIjo",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "PantaiKukup",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "CandiRatuBoko",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "PantaiWediombo",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "TebingBreksi",
+      "type": "keyword",
+      "status": 0
+    },
+    {
+      "name": "EmbungNglanggeran",
+      "type": "keyword",
+      "status": 0
+    },
+    {
+      "name": "PertigaanPasarGamping",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "PantaiPelabuhanPerikananSadengGunungKidul",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "PerempatanDemakIjo1",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "PerempatanTempel2",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "BundaranUGM3",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "FlyOverJomborTimur",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "PertigaanPasarPrambanan",
+      "type": "keyword",
+      "status": 0
+    }
+  ],
+  "MQTT": [
+    {
+      "name": "PrambananTC",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "PosPolisiJombor",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "PerempatanUPN1",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "ProlimanPrambanan1",
+      "type": "keyword",
+      "status": 0
+    },
+    {
+      "name": "PertigaanMaguwo2",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "TitikNolKmdariBentengVredeburg",
+      "type": "keyword",
+      "status": 1
+    },
+    {
+      "name": "MQTT CLEON VM",
+      "type": "mqtt",
+      "status": 0
+    }
+  ],
+  "CCTV KOTA": [
+    {
+      "name": "SIMPANG BAUSASRAN (BETHESDA)",
+      "type": "ping",
+      "status": 1
+    },
+    {
+      "name": "CCTV  MT HARYONO",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV  RTHP BUMEN",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV  RTHP JOPRABAN ",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV  SIMPANG TEGALGENDU",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV AHMAD DAHLAN",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV BALAIKKOTA",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV BOPLAS",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV COLOMBO",
+      "type": "port",
+      "status": 0
+    },
+    {
+      "name": "CCTV DEPAN GARDENA",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV DEPO PENGOK",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV DEPO REJOWINANGUN",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV DEPO SERANGAN",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV DEPOSAMPAH ARGOLUBANG",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV DEPOSAMPAH LAP KARANG",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV DEPOSAMPAH PS BERINGHARJO",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV DEPOSAMPAH PS KOTAGEDE",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV KOTABARU 3",
+      "type": "port",
+      "status": 0
+    },
+    {
+      "name": "CCTV KOTABARU 4",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV KOTABARU 9",
+      "type": "port",
+      "status": 0
+    },
+    {
+      "name": "CCTV KOTABARU 9",
+      "type": "ping",
+      "status": 0
+    },
+    {
+      "name": "CCTV MELIA",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV NGABEAN",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV PINGIT",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV REJOWINANGUN",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV SAGAN",
+      "type": "port",
+      "status": 0
+    },
+    {
+      "name": "CCTV SAGAN",
+      "type": "ping",
+      "status": 0
+    },
+    {
+      "name": "CCTV SARKEM 10 & 11",
+      "type": "port",
+      "status": 0
+    },
+    {
+      "name": "CCTV SARKEM 4",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV SARKEM 2 ",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV SARKEM 6 ",
+      "type": "port",
+      "status": 0
+    },
+    {
+      "name": "CCTV SARKEM 7",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV SIMPANG WIROSABAN",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV SUGJER ",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV TPS LIAR KATAMSO ",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV TPS LIAR MANDALA KRIDA",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV TPS LIAR MAS SUHARTO",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV TPS PRINGGOKUSUMAN",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV UPS KARANGMIRI",
+      "type": "port",
+      "status": 1
+    },
+    {
+      "name": "CCTV UPS KARANGMIRI",
+      "type": "ping",
+      "status": 0
+    },
+    {
+      "name": "CCTV  DPRD KOTA",
+      "type": "port",
+      "status": 1
+    }
+  ]
+}
